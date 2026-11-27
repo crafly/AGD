@@ -1,0 +1,139 @@
+project:
+  name: chicago_2020_census_adgd_nominal
+  categories:
+    - nh_white
+    - nh_black
+    - hispanic
+    - nh_asian
+    - nh_other
+  expected_city_population: 2746388
+  expected_layers:
+    community_area: 77
+    chicago_side: 9
+    ward: 50
+    police_district: 22
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  results: results
+
+sources:
+  census_pl_zip:
+    url: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Illinois/il2020.pl.zip
+    filename: il2020.pl.zip
+  census_field_names:
+    url: https://www2.census.gov/programs-surveys/decennial/rdo/about/2020-census-program/Phase3/SupportMaterials/2020_PLSummaryFile_FieldNames.xlsx
+    filename: 2020_PLSummaryFile_FieldNames.xlsx
+  cook_county_blocks:
+    url: https://www2.census.gov/geo/tiger/TIGER2020PL/LAYER/TABBLOCK/2020/tl_2020_17031_tabblock20.zip
+    filename: tl_2020_17031_tabblock20.zip
+  community_area_geojson:
+    url: https://data.cityofchicago.org/api/geospatial/igwz-8jzy?method=export&format=GeoJSON
+    filename: community_areas.geojson
+  community_area_metadata:
+    url: https://data.cityofchicago.org/api/views/igwz-8jzy
+    filename: community_areas_metadata.json
+  ward_2015_2023_geojson:
+    url: https://data.cityofchicago.org/api/geospatial/k9yb-bpqx?method=export&format=GeoJSON
+    filename: wards_2015_2023.geojson
+  ward_2015_2023_metadata:
+    url: https://data.cityofchicago.org/api/views/k9yb-bpqx
+    filename: wards_2015_2023_metadata.json
+  police_current_metadata:
+    url: https://data.cityofchicago.org/api/views/fthy-xz3r
+    filename: police_districts_current_metadata.json
+  cpd_2020_map:
+    url: https://www.chicagopolice.org/wp-content/uploads/legacy/2020/07/CPD-Area-Map.pdf
+    filename: CPD_Area_Map_2020-04-23.pdf
+    optional: true
+  zenodo_record:
+    url: https://zenodo.org/api/records/18111458
+    filename: zenodo_18111458.json
+  police_crosswalk:
+    url: https://zenodo.org/api/records/18111458/files/ChiBlocks2020-PoliceDistricts_full_crosswalk.csv/content
+    filename: ChiBlocks2020-PoliceDistricts_full_crosswalk.csv
+    expected_md5: 7064f24ba6121d250e6b2e8b509ddac5
+  community_crosswalk:
+    url: https://zenodo.org/api/records/18111458/files/ChiBlocks2020-CommunityAreas_full_crosswalk.csv/content
+    filename: ChiBlocks2020-CommunityAreas_full_crosswalk.csv
+    expected_md5: 8c2c265e9f97dec88f17815f1b76da6d
+  police_shp:
+    url: https://zenodo.org/api/records/18111458/files/PoliceDistricts.shp/content
+    filename: PoliceDistricts.shp
+  police_shx:
+    url: https://zenodo.org/api/records/18111458/files/PoliceDistricts.shx/content
+    filename: PoliceDistricts.shx
+  police_dbf:
+    url: https://zenodo.org/api/records/18111458/files/PoliceDistricts.dbf/content
+    filename: PoliceDistricts.dbf
+  police_prj:
+    url: https://zenodo.org/api/records/18111458/files/PoliceDistricts.prj/content
+    filename: PoliceDistricts.prj
+  police_cpg:
+    url: https://zenodo.org/api/records/18111458/files/PoliceDistricts.cpg/content
+    filename: PoliceDistricts.cpg
+  chicago_sides_report:
+    url: https://consortium.uchicago.edu/sites/default/files/2020-07/Trends%20in%20Computer%20Science%20Education-Jun2020-Consortium.pdf
+    filename: uchicago_chicago_sides_appendix.pdf
+
+census:
+  state_fips: "17"
+  county_fips: "031"
+  chicago_place_fips: "14000"
+  block_sumlev: "750"
+  chunksize: 250000
+  fields:
+    total: P0020001
+    hispanic: P0020002
+    not_hispanic: P0020003
+    nh_white: P0020005
+    nh_black: P0020006
+    nh_asian: P0020008
+
+geography:
+  projected_crs: EPSG:6454
+  cross_boundary_tolerance: 0.000001
+  main_assignment:
+    community_area: census_internal_point
+    ward: census_internal_point
+    police_district: maximum_area_overlap
+  sensitivity_assignments:
+    - census_internal_point
+    - maximum_area_overlap
+    - area_weighted_fractional
+
+analysis:
+  permutation_repetitions: 1000
+  bootstrap_repetitions: 10000
+  alpha: 0.05
+  permutation_seed: 20200923
+  bootstrap_seed: 20200924
+  baseline_permutation_seed: 20200925
+  spatial_baseline_permutation_seed: 20200926
+  mode_tie_policy: set_equality
+  permutation_tail_primary: greater_than_or_equal
+  permutation_tail_sensitivity: strict_greater_than
+  bootstrap_unit: resident_observation
+  # The final paper Section III-E reports alpha and 1-alpha empirical
+  # quantiles.  At alpha=0.05 this is the central 90% interval.
+  bootstrap_interval_quantiles: [0.05, 0.95]
+  # Descriptive permutation-null intervals are not part of the decision rule.
+  null_interval_percentiles: [0.025, 0.975]
+  id_pairs:
+    - [community_area, chicago_side]
+    - [community_area, ward]
+    - [community_area, police_district]
+    - [chicago_side, ward]
+    - [chicago_side, police_district]
+    - [ward, police_district]
+  small_joint_population_thresholds: [10, 100]
+  equality_tolerance: 1.0e-12
+
+baseline:
+  # SRS-GD accepts a general adjacency matrix; SWMI explicitly uses k-order
+  # topological adjacency. Order 1 is pre-specified as the common main scale.
+  main_neighborhood_order: 1
+  sensitivity_neighborhood_orders: [1, 2]
+  checkpoint_every: 100

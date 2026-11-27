@@ -1,0 +1,29 @@
+paper_sha256: b446eda28380446f82b3302800b2f8901c898039fdecc3c7d000d8999b16b206
+measurement_years: [2020, 2024]
+target: official_forest_type_group_of_dominant_forest_condition
+factors: [STATE, UNIT, ECO_DIV, ECO_PROV]
+alpha: 0.05
+permutations: 1000
+bootstrap_replicates: 10000
+bootstrap_quantiles: [0.05, 0.95]
+bootstrap_interval_label: central_90_percent_paper_literal
+seed: 20261009
+mode_tie_rule: smallest_official_group_code
+equality_tolerance: 1.0e-12
+graph_primary_k: 5
+graph_sensitivity_k: 8
+graph_symmetrization: union
+primary_baselines: [RN, BN, SRS_GD]
+extra_swmi: true
+workers: 8
+checkpoint_batch: 100
+srs_native_sample_fraction: 0.10
+swmi:
+  paper_file: SWMI.pdf
+  paper_sha256: 09ee3b5b29562aa6393f2390b929ecffd89b80f8e7f85ba7fe33ba36d4610eca
+  spatial_lag_order: 1
+  include_center: false
+  permutations: 1000
+  permutation_stage: 1
+  tail: upper
+  continuous_binning: false

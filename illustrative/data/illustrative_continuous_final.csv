@@ -1,0 +1,321 @@
+﻿dataset_id,dataset_name,observation_id,row,col,stratum,y
+a,No SSH,1,1,1,S1,12.0
+a,No SSH,2,1,2,S1,9.0
+a,No SSH,3,1,3,S1,8.0
+a,No SSH,4,1,4,S1,9.0
+a,No SSH,5,1,5,S2,12.0
+a,No SSH,6,1,6,S2,9.0
+a,No SSH,7,1,7,S2,8.0
+a,No SSH,8,1,8,S2,9.0
+a,No SSH,9,2,1,S1,9.0
+a,No SSH,10,2,2,S1,9.0
+a,No SSH,11,2,3,S1,11.0
+a,No SSH,12,2,4,S1,12.0
+a,No SSH,13,2,5,S2,9.0
+a,No SSH,14,2,6,S2,9.0
+a,No SSH,15,2,7,S2,11.0
+a,No SSH,16,2,8,S2,12.0
+a,No SSH,17,3,1,S1,12.0
+a,No SSH,18,3,2,S1,11.0
+a,No SSH,19,3,3,S1,8.0
+a,No SSH,20,3,4,S1,12.0
+a,No SSH,21,3,5,S2,12.0
+a,No SSH,22,3,6,S2,11.0
+a,No SSH,23,3,7,S2,8.0
+a,No SSH,24,3,8,S2,12.0
+a,No SSH,25,4,1,S1,8.0
+a,No SSH,26,4,2,S1,8.0
+a,No SSH,27,4,3,S1,11.0
+a,No SSH,28,4,4,S1,11.0
+a,No SSH,29,4,5,S2,8.0
+a,No SSH,30,4,6,S2,8.0
+a,No SSH,31,4,7,S2,11.0
+a,No SSH,32,4,8,S2,11.0
+a,No SSH,33,5,1,S1,8.0
+a,No SSH,34,5,2,S1,12.0
+a,No SSH,35,5,3,S1,9.0
+a,No SSH,36,5,4,S1,12.0
+a,No SSH,37,5,5,S2,8.0
+a,No SSH,38,5,6,S2,12.0
+a,No SSH,39,5,7,S2,9.0
+a,No SSH,40,5,8,S2,12.0
+a,No SSH,41,6,1,S1,9.0
+a,No SSH,42,6,2,S1,9.0
+a,No SSH,43,6,3,S1,8.0
+a,No SSH,44,6,4,S1,8.0
+a,No SSH,45,6,5,S2,9.0
+a,No SSH,46,6,6,S2,9.0
+a,No SSH,47,6,7,S2,8.0
+a,No SSH,48,6,8,S2,8.0
+a,No SSH,49,7,1,S1,12.0
+a,No SSH,50,7,2,S1,12.0
+a,No SSH,51,7,3,S1,8.0
+a,No SSH,52,7,4,S1,11.0
+a,No SSH,53,7,5,S2,12.0
+a,No SSH,54,7,6,S2,12.0
+a,No SSH,55,7,7,S2,8.0
+a,No SSH,56,7,8,S2,11.0
+a,No SSH,57,8,1,S1,11.0
+a,No SSH,58,8,2,S1,11.0
+a,No SSH,59,8,3,S1,11.0
+a,No SSH,60,8,4,S1,9.0
+a,No SSH,61,8,5,S2,11.0
+a,No SSH,62,8,6,S2,11.0
+a,No SSH,63,8,7,S2,11.0
+a,No SSH,64,8,8,S2,9.0
+b,Central-tendency difference,1,1,1,S1,6.0
+b,Central-tendency difference,2,1,2,S1,6.0
+b,Central-tendency difference,3,1,3,S1,3.0
+b,Central-tendency difference,4,1,4,S1,6.0
+b,Central-tendency difference,5,1,5,S2,11
+b,Central-tendency difference,6,1,6,S2,11
+b,Central-tendency difference,7,1,7,S2,8
+b,Central-tendency difference,8,1,8,S2,11
+b,Central-tendency difference,9,2,1,S1,3.0
+b,Central-tendency difference,10,2,2,S1,4.0
+b,Central-tendency difference,11,2,3,S1,6.0
+b,Central-tendency difference,12,2,4,S1,4.0
+b,Central-tendency difference,13,2,5,S2,8
+b,Central-tendency difference,14,2,6,S2,9
+b,Central-tendency difference,15,2,7,S2,11
+b,Central-tendency difference,16,2,8,S2,9
+b,Central-tendency difference,17,3,1,S1,4.0
+b,Central-tendency difference,18,3,2,S1,4.0
+b,Central-tendency difference,19,3,3,S1,7.0
+b,Central-tendency difference,20,3,4,S1,7.0
+b,Central-tendency difference,21,3,5,S2,9
+b,Central-tendency difference,22,3,6,S2,9
+b,Central-tendency difference,23,3,7,S2,12
+b,Central-tendency difference,24,3,8,S2,12
+b,Central-tendency difference,25,4,1,S1,6.0
+b,Central-tendency difference,26,4,2,S1,4.0
+b,Central-tendency difference,27,4,3,S1,6.0
+b,Central-tendency difference,28,4,4,S1,3.0
+b,Central-tendency difference,29,4,5,S2,11
+b,Central-tendency difference,30,4,6,S2,9
+b,Central-tendency difference,31,4,7,S2,11
+b,Central-tendency difference,32,4,8,S2,8
+b,Central-tendency difference,33,5,1,S1,6.0
+b,Central-tendency difference,34,5,2,S1,3.0
+b,Central-tendency difference,35,5,3,S1,3.0
+b,Central-tendency difference,36,5,4,S1,3.0
+b,Central-tendency difference,37,5,5,S2,11
+b,Central-tendency difference,38,5,6,S2,8
+b,Central-tendency difference,39,5,7,S2,8
+b,Central-tendency difference,40,5,8,S2,8
+b,Central-tendency difference,41,6,1,S1,7.0
+b,Central-tendency difference,42,6,2,S1,4.0
+b,Central-tendency difference,43,6,3,S1,4.0
+b,Central-tendency difference,44,6,4,S1,7.0
+b,Central-tendency difference,45,6,5,S2,12
+b,Central-tendency difference,46,6,6,S2,9
+b,Central-tendency difference,47,6,7,S2,9
+b,Central-tendency difference,48,6,8,S2,12
+b,Central-tendency difference,49,7,1,S1,7.0
+b,Central-tendency difference,50,7,2,S1,7.0
+b,Central-tendency difference,51,7,3,S1,6.0
+b,Central-tendency difference,52,7,4,S1,4.0
+b,Central-tendency difference,53,7,5,S2,12
+b,Central-tendency difference,54,7,6,S2,12
+b,Central-tendency difference,55,7,7,S2,11
+b,Central-tendency difference,56,7,8,S2,9
+b,Central-tendency difference,57,8,1,S1,7.0
+b,Central-tendency difference,58,8,2,S1,3.0
+b,Central-tendency difference,59,8,3,S1,7.0
+b,Central-tendency difference,60,8,4,S1,3.0
+b,Central-tendency difference,61,8,5,S2,12
+b,Central-tendency difference,62,8,6,S2,8
+b,Central-tendency difference,63,8,7,S2,12
+b,Central-tendency difference,64,8,8,S2,8
+c,"Equal mean, different median",1,1,1,S1,6.0
+c,"Equal mean, different median",2,1,2,S1,6.0
+c,"Equal mean, different median",3,1,3,S1,4.0
+c,"Equal mean, different median",4,1,4,S1,6.0
+c,"Equal mean, different median",5,1,5,S2,3.0
+c,"Equal mean, different median",6,1,6,S2,11.0
+c,"Equal mean, different median",7,1,7,S2,3.0
+c,"Equal mean, different median",8,1,8,S2,3.0
+c,"Equal mean, different median",9,2,1,S1,6.0
+c,"Equal mean, different median",10,2,2,S1,4.0
+c,"Equal mean, different median",11,2,3,S1,6.0
+c,"Equal mean, different median",12,2,4,S1,4.0
+c,"Equal mean, different median",13,2,5,S2,11.0
+c,"Equal mean, different median",14,2,6,S2,11.0
+c,"Equal mean, different median",15,2,7,S2,3.0
+c,"Equal mean, different median",16,2,8,S2,3.0
+c,"Equal mean, different median",17,3,1,S1,4.0
+c,"Equal mean, different median",18,3,2,S1,4.0
+c,"Equal mean, different median",19,3,3,S1,6.0
+c,"Equal mean, different median",20,3,4,S1,4.0
+c,"Equal mean, different median",21,3,5,S2,3.0
+c,"Equal mean, different median",22,3,6,S2,3.0
+c,"Equal mean, different median",23,3,7,S2,3.0
+c,"Equal mean, different median",24,3,8,S2,3.0
+c,"Equal mean, different median",25,4,1,S1,6.0
+c,"Equal mean, different median",26,4,2,S1,6.0
+c,"Equal mean, different median",27,4,3,S1,6.0
+c,"Equal mean, different median",28,4,4,S1,6.0
+c,"Equal mean, different median",29,4,5,S2,3.0
+c,"Equal mean, different median",30,4,6,S2,3.0
+c,"Equal mean, different median",31,4,7,S2,3.0
+c,"Equal mean, different median",32,4,8,S2,3.0
+c,"Equal mean, different median",33,5,1,S1,4.0
+c,"Equal mean, different median",34,5,2,S1,4.0
+c,"Equal mean, different median",35,5,3,S1,4.0
+c,"Equal mean, different median",36,5,4,S1,4.0
+c,"Equal mean, different median",37,5,5,S2,3.0
+c,"Equal mean, different median",38,5,6,S2,3.0
+c,"Equal mean, different median",39,5,7,S2,11.0
+c,"Equal mean, different median",40,5,8,S2,3.0
+c,"Equal mean, different median",41,6,1,S1,6.0
+c,"Equal mean, different median",42,6,2,S1,6.0
+c,"Equal mean, different median",43,6,3,S1,4.0
+c,"Equal mean, different median",44,6,4,S1,4.0
+c,"Equal mean, different median",45,6,5,S2,11.0
+c,"Equal mean, different median",46,6,6,S2,11.0
+c,"Equal mean, different median",47,6,7,S2,3.0
+c,"Equal mean, different median",48,6,8,S2,3.0
+c,"Equal mean, different median",49,7,1,S1,6.0
+c,"Equal mean, different median",50,7,2,S1,6.0
+c,"Equal mean, different median",51,7,3,S1,4.0
+c,"Equal mean, different median",52,7,4,S1,4.0
+c,"Equal mean, different median",53,7,5,S2,3.0
+c,"Equal mean, different median",54,7,6,S2,3.0
+c,"Equal mean, different median",55,7,7,S2,3.0
+c,"Equal mean, different median",56,7,8,S2,3.0
+c,"Equal mean, different median",57,8,1,S1,4.0
+c,"Equal mean, different median",58,8,2,S1,4.0
+c,"Equal mean, different median",59,8,3,S1,6.0
+c,"Equal mean, different median",60,8,4,S1,6.0
+c,"Equal mean, different median",61,8,5,S2,11.0
+c,"Equal mean, different median",62,8,6,S2,11.0
+c,"Equal mean, different median",63,8,7,S2,3.0
+c,"Equal mean, different median",64,8,8,S2,3.0
+d,Dispersion difference,1,1,1,S1,10.161290322580644
+d,Dispersion difference,2,1,2,S1,10.096774193548388
+d,Dispersion difference,3,1,3,S1,9.64516129032258
+d,Dispersion difference,4,1,4,S1,10.806451612903226
+d,Dispersion difference,5,1,5,S2,6.290322580645161
+d,Dispersion difference,6,1,6,S2,7.903225806451613
+d,Dispersion difference,7,1,7,S2,5.32258064516129
+d,Dispersion difference,8,1,8,S2,6.612903225806452
+d,Dispersion difference,9,2,1,S1,9.709677419354838
+d,Dispersion difference,10,2,2,S1,10.741935483870968
+d,Dispersion difference,11,2,3,S1,10.870967741935484
+d,Dispersion difference,12,2,4,S1,9.32258064516129
+d,Dispersion difference,13,2,5,S2,5.967741935483871
+d,Dispersion difference,14,2,6,S2,11.129032258064516
+d,Dispersion difference,15,2,7,S2,6.935483870967742
+d,Dispersion difference,16,2,8,S2,10.806451612903226
+d,Dispersion difference,17,3,1,S1,9.838709677419354
+d,Dispersion difference,18,3,2,S1,9.967741935483872
+d,Dispersion difference,19,3,3,S1,9.258064516129032
+d,Dispersion difference,20,3,4,S1,9.516129032258064
+d,Dispersion difference,21,3,5,S2,11.774193548387096
+d,Dispersion difference,22,3,6,S2,13.709677419354838
+d,Dispersion difference,23,3,7,S2,8.225806451612904
+d,Dispersion difference,24,3,8,S2,5.645161290322581
+d,Dispersion difference,25,4,1,S1,10.032258064516128
+d,Dispersion difference,26,4,2,S1,10.419354838709678
+d,Dispersion difference,27,4,3,S1,10.483870967741936
+d,Dispersion difference,28,4,4,S1,9.387096774193548
+d,Dispersion difference,29,4,5,S2,7.580645161290322
+d,Dispersion difference,30,4,6,S2,8.870967741935484
+d,Dispersion difference,31,4,7,S2,13.387096774193548
+d,Dispersion difference,32,4,8,S2,9.193548387096774
+d,Dispersion difference,33,5,1,S1,9.580645161290322
+d,Dispersion difference,34,5,2,S1,10.935483870967742
+d,Dispersion difference,35,5,3,S1,9.0
+d,Dispersion difference,36,5,4,S1,9.451612903225806
+d,Dispersion difference,37,5,5,S2,15.0
+d,Dispersion difference,38,5,6,S2,12.741935483870968
+d,Dispersion difference,39,5,7,S2,14.032258064516128
+d,Dispersion difference,40,5,8,S2,5.0
+d,Dispersion difference,41,6,1,S1,10.67741935483871
+d,Dispersion difference,42,6,2,S1,9.903225806451612
+d,Dispersion difference,43,6,3,S1,9.193548387096774
+d,Dispersion difference,44,6,4,S1,10.612903225806452
+d,Dispersion difference,45,6,5,S2,9.838709677419356
+d,Dispersion difference,46,6,6,S2,13.064516129032258
+d,Dispersion difference,47,6,7,S2,10.483870967741936
+d,Dispersion difference,48,6,8,S2,12.096774193548388
+d,Dispersion difference,49,7,1,S1,10.290322580645162
+d,Dispersion difference,50,7,2,S1,11.0
+d,Dispersion difference,51,7,3,S1,10.225806451612904
+d,Dispersion difference,52,7,4,S1,10.35483870967742
+d,Dispersion difference,53,7,5,S2,14.35483870967742
+d,Dispersion difference,54,7,6,S2,10.161290322580644
+d,Dispersion difference,55,7,7,S2,11.451612903225806
+d,Dispersion difference,56,7,8,S2,8.548387096774194
+d,Dispersion difference,57,8,1,S1,9.774193548387096
+d,Dispersion difference,58,8,2,S1,9.064516129032258
+d,Dispersion difference,59,8,3,S1,10.548387096774194
+d,Dispersion difference,60,8,4,S1,9.129032258064516
+d,Dispersion difference,61,8,5,S2,12.419354838709676
+d,Dispersion difference,62,8,6,S2,9.516129032258064
+d,Dispersion difference,63,8,7,S2,7.258064516129032
+d,Dispersion difference,64,8,8,S2,14.67741935483871
+e,Outlier-driven CV difference,1,1,1,S1,9.0
+e,Outlier-driven CV difference,2,1,2,S1,12.0
+e,Outlier-driven CV difference,3,1,3,S1,11.0
+e,Outlier-driven CV difference,4,1,4,S1,9.0
+e,Outlier-driven CV difference,5,1,5,S2,12.0
+e,Outlier-driven CV difference,6,1,6,S2,30.0
+e,Outlier-driven CV difference,7,1,7,S2,9.0
+e,Outlier-driven CV difference,8,1,8,S2,8.0
+e,Outlier-driven CV difference,9,2,1,S1,12.0
+e,Outlier-driven CV difference,10,2,2,S1,9.0
+e,Outlier-driven CV difference,11,2,3,S1,8.0
+e,Outlier-driven CV difference,12,2,4,S1,12.0
+e,Outlier-driven CV difference,13,2,5,S2,9.0
+e,Outlier-driven CV difference,14,2,6,S2,11.0
+e,Outlier-driven CV difference,15,2,7,S2,12.0
+e,Outlier-driven CV difference,16,2,8,S2,11.0
+e,Outlier-driven CV difference,17,3,1,S1,11.0
+e,Outlier-driven CV difference,18,3,2,S1,12.0
+e,Outlier-driven CV difference,19,3,3,S1,11.0
+e,Outlier-driven CV difference,20,3,4,S1,11.0
+e,Outlier-driven CV difference,21,3,5,S2,8.0
+e,Outlier-driven CV difference,22,3,6,S2,12.0
+e,Outlier-driven CV difference,23,3,7,S2,8.0
+e,Outlier-driven CV difference,24,3,8,S2,12.0
+e,Outlier-driven CV difference,25,4,1,S1,9.0
+e,Outlier-driven CV difference,26,4,2,S1,12.0
+e,Outlier-driven CV difference,27,4,3,S1,8.0
+e,Outlier-driven CV difference,28,4,4,S1,12.0
+e,Outlier-driven CV difference,29,4,5,S2,9.0
+e,Outlier-driven CV difference,30,4,6,S2,30.0
+e,Outlier-driven CV difference,31,4,7,S2,9.0
+e,Outlier-driven CV difference,32,4,8,S2,-10.0
+e,Outlier-driven CV difference,33,5,1,S1,9.0
+e,Outlier-driven CV difference,34,5,2,S1,11.0
+e,Outlier-driven CV difference,35,5,3,S1,9.0
+e,Outlier-driven CV difference,36,5,4,S1,8.0
+e,Outlier-driven CV difference,37,5,5,S2,9.0
+e,Outlier-driven CV difference,38,5,6,S2,11.0
+e,Outlier-driven CV difference,39,5,7,S2,9.0
+e,Outlier-driven CV difference,40,5,8,S2,11.0
+e,Outlier-driven CV difference,41,6,1,S1,12.0
+e,Outlier-driven CV difference,42,6,2,S1,11.0
+e,Outlier-driven CV difference,43,6,3,S1,9.0
+e,Outlier-driven CV difference,44,6,4,S1,12.0
+e,Outlier-driven CV difference,45,6,5,S2,11.0
+e,Outlier-driven CV difference,46,6,6,S2,12.0
+e,Outlier-driven CV difference,47,6,7,S2,11.0
+e,Outlier-driven CV difference,48,6,8,S2,11.0
+e,Outlier-driven CV difference,49,7,1,S1,8.0
+e,Outlier-driven CV difference,50,7,2,S1,8.0
+e,Outlier-driven CV difference,51,7,3,S1,9.0
+e,Outlier-driven CV difference,52,7,4,S1,11.0
+e,Outlier-driven CV difference,53,7,5,S2,11.0
+e,Outlier-driven CV difference,54,7,6,S2,9.0
+e,Outlier-driven CV difference,55,7,7,S2,-10.0
+e,Outlier-driven CV difference,56,7,8,S2,9.0
+e,Outlier-driven CV difference,57,8,1,S1,8.0
+e,Outlier-driven CV difference,58,8,2,S1,8.0
+e,Outlier-driven CV difference,59,8,3,S1,11.0
+e,Outlier-driven CV difference,60,8,4,S1,8.0
+e,Outlier-driven CV difference,61,8,5,S2,-10.0
+e,Outlier-driven CV difference,62,8,6,S2,30.0
+e,Outlier-driven CV difference,63,8,7,S2,8.0
+e,Outlier-driven CV difference,64,8,8,S2,8.0
