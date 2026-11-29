@@ -1,6 +1,6 @@
 # Application-Driven Geographical Detector (AGD)
 
-Experiment code for *A Universal Framework for Constructing Application-Tailored Stratified Heterogeneity Indices in Geographical Detectors* by Chenjie Wang, Minhu Yang, Hexiang Bai, and Deyu Li.
+Experiment code for *Beyond Single Indices: An Application-Driven Framework for Quantifying Spatial Stratified Heterogeneity* by Chenjie Wang, Minhu Yang, Hexiang Bai, and Deyu Li.
 
 This repository reproduces the numerical experiments in Tables III–X. All data required for the standard runs are included. Once the Python dependencies are installed, use the run commands in each section. Follow the raw-data steps only to rebuild an analysis input.
 
